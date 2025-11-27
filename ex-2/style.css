@@ -1,1 +1,30 @@
 /* Start coding here */
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    border: 16px solid lightgray;
+    
+}
+
+.box1{
+    border: 12px solid black;
+}
+
+.box2{
+    border: 24px solid crimson;
+}
+
+.box3{
+    background-color: khaki;
+    justify-items: center;
+    
+}
+
+h1{
+    padding: 30px 0px 1000px 0px;
+}
